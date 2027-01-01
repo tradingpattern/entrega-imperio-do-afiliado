@@ -3,117 +3,121 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Compra confirmada — Império do Afiliado: baixe seu guia</title>
-<meta name="description" content="Obrigado pela compra do Império do Afiliado — Guia Completo. Baixe o PDF e siga os próximos passos.">
-<meta name="robots" content="noindex,nofollow">
+<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex">
+<meta name="referrer" content="no-referrer">
+<title>Área do Cliente — Império do Afiliado</title>
+<meta name="description" content="Área privada de entrega do guia Império do Afiliado e seus bônus.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
-  :root{
-    --violeta:#2b1055; --violeta-2:#4c1d95; --fundo:#160a2e;
-    --dourado:#f5c542; --dourado-2:#b8860b;
-    --texto:#f7f4fc; --suave:#d9cdf5; --muted:#bda9e8;
-    --card:rgba(255,255,255,.05); --borda:rgba(245,197,66,.35);
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  body{
-    font-family:Georgia,'Times New Roman',serif;color:var(--texto);
-    background:
-      radial-gradient(900px 500px at 50% -10%,rgba(76,29,149,.75),transparent 60%),
-      radial-gradient(700px 420px at 85% 110%,rgba(184,134,11,.22),transparent 60%),
-      linear-gradient(180deg,var(--fundo),#0d051d);
-    min-height:100vh;display:flex;align-items:center;justify-content:center;
-    padding:32px 18px;line-height:1.6;
-  }
-  main{width:100%;max-width:680px;text-align:center}
-  .coroa{width:76px;height:76px;margin:0 auto 10px;display:block;filter:drop-shadow(0 6px 22px rgba(245,197,66,.35))}
-  .selo{
-    display:inline-block;font-family:Arial,Helvetica,sans-serif;font-size:.78rem;
-    letter-spacing:.22em;text-transform:uppercase;color:var(--dourado);
-    border:1px solid var(--borda);border-radius:999px;padding:7px 16px;margin-bottom:20px;
-    background:rgba(245,197,66,.07);
-  }
-  h1{font-size:clamp(2rem,6vw,3.1rem);line-height:1.15;font-weight:700}
-  h1 .ouro{color:var(--dourado)}
-  .sub{color:var(--suave);font-size:1.08rem;margin:16px auto 30px;max-width:540px}
-  .card{
-    background:var(--card);border:1px solid var(--borda);border-radius:22px;
-    padding:34px 28px;backdrop-filter:blur(6px);
-    box-shadow:0 24px 60px rgba(0,0,0,.45);
-  }
-  .card h2{font-size:1.35rem;margin-bottom:6px}
-  .card p{color:var(--muted);font-size:.98rem;margin-bottom:24px}
-  .botao{
-    display:inline-block;font-family:Arial,Helvetica,sans-serif;font-weight:700;
-    font-size:1.08rem;text-decoration:none;color:#241203;
-    background:linear-gradient(180deg,#ffd968,var(--dourado) 55%,#e0aa1e);
-    padding:17px 38px;border-radius:999px;
-    box-shadow:0 12px 32px rgba(245,197,66,.35),inset 0 1px 0 rgba(255,255,255,.6);
-    transition:transform .15s ease,box-shadow .15s ease;
-  }
-  .botao:hover{transform:translateY(-2px);box-shadow:0 16px 38px rgba(245,197,66,.45),inset 0 1px 0 rgba(255,255,255,.6)}
-  .nota{font-family:Arial,Helvetica,sans-serif;font-size:.85rem;color:var(--muted);margin-top:16px}
-  .passos{text-align:left;margin-top:36px}
-  .passos h2{text-align:center;font-size:1.3rem;margin-bottom:18px}
-  .passos ol{list-style:none;counter-reset:passo;display:grid;gap:12px}
-  .passos li{
-    counter-increment:passo;display:flex;gap:14px;align-items:flex-start;
-    background:var(--card);border:1px solid rgba(189,169,232,.22);
-    border-radius:16px;padding:16px 18px;color:var(--suave);font-size:1rem;
-  }
-  .passos li::before{
-    content:counter(passo);flex:0 0 auto;width:32px;height:32px;border-radius:50%;
-    display:flex;align-items:center;justify-content:center;
-    font-family:Arial,Helvetica,sans-serif;font-weight:700;color:#241203;
-    background:linear-gradient(180deg,#ffd968,var(--dourado));
-  }
-  .passos strong{color:var(--texto)}
-  footer{margin-top:38px;color:var(--muted);font-size:.88rem;font-family:Arial,Helvetica,sans-serif}
-  footer .marca{color:var(--dourado);letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+:root{--violeta:#2b1055;--violeta2:#221133;--roxo:#5b21b6;--dourado:#f5c542;--papel:#f7f4fc;--tinta:#221133;--cinza:#5c5470;--linha:#e3d9f2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--papel);color:var(--tinta);line-height:1.6}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;line-height:1.12}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{background:rgba(43,16,85,.97);color:#fff;position:sticky;top:0;z-index:10}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;padding-top:15px;padding-bottom:15px}
+.marca{display:flex;align-items:center;gap:10px;font-family:Georgia,serif;font-weight:700;font-size:1.12rem}
+.marca em{color:var(--dourado);font-style:normal}
+.area{border:1px solid rgba(245,197,66,.55);color:var(--dourado);border-radius:999px;padding:6px 13px;font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;white-space:nowrap}
+.hero{background:radial-gradient(1000px 500px at 88% -10%,#4c1d95 0,transparent 60%),linear-gradient(160deg,var(--violeta),var(--violeta2));color:#fff}
+.hero .wrap{padding:70px 22px 76px}
+.selo{display:inline-block;border:1px solid rgba(245,197,66,.55);color:var(--dourado);border-radius:999px;padding:6px 14px;font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase}
+.hero h1{font-size:clamp(2.35rem,5.4vw,3.7rem);max-width:13em;margin:22px 0 16px}
+.hero h1 span{color:var(--dourado)}
+.hero p{color:#e6def7;font-size:1.1rem;max-width:46em}
+.aviso{margin-top:26px;display:inline-block;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:14px;padding:13px 16px;color:#e6def7;font-size:.94rem}
+section{padding:68px 0}
+.rotulo{font-size:.78rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--roxo);margin-bottom:12px}
+section h2{font-size:clamp(1.85rem,3.6vw,2.5rem);margin-bottom:14px}
+.intro{color:var(--cinza);max-width:46em}
+.destaque{display:grid;grid-template-columns:.72fr 1.28fr;margin-top:38px;background:#fff;border:2px solid var(--dourado);border-radius:24px;overflow:hidden;box-shadow:0 28px 60px rgba(43,16,85,.16);text-decoration:none;color:inherit;transition:transform .2s ease,box-shadow .2s ease}
+.destaque:hover,.card:hover{transform:translateY(-4px);box-shadow:0 24px 48px rgba(43,16,85,.16)}
+.capa{background:linear-gradient(165deg,#3b1470,#1d0a3d);color:#fff;padding:42px 30px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:340px}
+.capa .mini{color:var(--dourado);font-size:.7rem;font-weight:800;letter-spacing:.28em;margin:18px 0 10px}
+.capa h3{font-size:2.15rem}.capa p{color:#d9cdf5;font-size:.92rem;margin-top:12px}
+.conteudo{padding:38px}
+.tag{display:inline-block;background:#fff3cf;color:#7a5200;border-radius:999px;padding:5px 11px;font-size:.74rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.conteudo h3{font-size:1.75rem;margin:16px 0 10px}
+.conteudo p,.card p{color:var(--cinza)}
+.meta{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0}
+.meta span{background:var(--papel);border:1px solid var(--linha);border-radius:999px;padding:6px 11px;font-size:.84rem;font-weight:650}
+.baixar{display:inline-flex;align-items:center;gap:9px;background:var(--dourado);color:var(--violeta2);font-weight:800;border-radius:999px;padding:14px 24px;box-shadow:0 8px 24px rgba(245,197,66,.35)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--linha);border-radius:20px;padding:28px 25px;text-decoration:none;color:inherit;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease}
+.card:hover{border-color:var(--dourado)}
+.icone{display:inline-flex;align-items:center;justify-content:center;width:46px;height:46px;border-radius:50%;background:var(--violeta);color:var(--dourado);font-family:Georgia,serif;font-weight:700;margin-bottom:18px}
+.card h3{font-size:1.28rem;margin-bottom:9px}.card .meta{margin:18px 0}
+.card .baixar{margin-top:auto;align-self:flex-start;padding:11px 18px;font-size:.94rem}
+.passos{background:#fff;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha)}
+.lista-passos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:38px}
+.passo{background:var(--papel);border:1px solid var(--linha);border-radius:18px;padding:24px}
+.passo b{display:inline-flex;width:38px;height:38px;align-items:center;justify-content:center;border-radius:50%;background:var(--violeta);color:var(--dourado);font-family:Georgia,serif;margin-bottom:15px}
+.passo h3{font-size:1.12rem;margin-bottom:8px}.passo p{color:var(--cinza);font-size:.94rem}
+.garantia{display:grid;grid-template-columns:auto 1fr;gap:24px;align-items:center;background:linear-gradient(160deg,var(--violeta2),var(--violeta));color:#fff;border-radius:22px;padding:32px;margin-top:42px}
+.selo7{width:94px;height:94px;border-radius:50%;background:var(--dourado);color:var(--violeta2);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:Georgia,serif;line-height:1}
+.selo7 strong{font-size:2.1rem}.selo7 span{font-family:Inter,system-ui,sans-serif;font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;margin-top:4px}
+.garantia h3{font-size:1.5rem;margin-bottom:8px}.garantia p{color:#e6def7}
+footer{background:var(--violeta2);color:#bda9e8;padding:42px 0;font-size:.88rem}
+footer .wrap{display:grid;gap:12px}footer strong{color:#fff}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}.lista-passos{grid-template-columns:1fr 1fr}.destaque{grid-template-columns:1fr}.capa{min-height:300px}}
+@media(max-width:620px){.grid,.lista-passos{grid-template-columns:1fr}.garantia{grid-template-columns:1fr;text-align:center}.selo7{margin:auto}.area{display:none}.hero .wrap{padding:52px 22px 60px}section{padding:52px 0}.conteudo{padding:30px 24px}}
 </style>
 </head>
 <body>
+<header><div class="wrap">
+<div class="marca"><svg viewBox="0 0 64 64" width="30" height="30" aria-hidden="true"><path d="M6 46 L12 20 L24 34 L32 14 L40 34 L52 20 L58 46 Z" fill="#f5c542"/><rect x="6" y="48" width="52" height="6" rx="3" fill="#f5c542"/></svg>Império <em>do Afiliado</em></div>
+<span class="area">Área do cliente</span>
+</div></header>
 <main>
-  <svg class="coroa" viewBox="0 0 100 100" role="img" aria-label="Coroa do Império do Afiliado">
-    <defs>
-      <linearGradient id="ouro" x1="0" y1="0" x2="0" y2="1">
-        <stop offset="0" stop-color="#ffd968"/><stop offset=".55" stop-color="#f5c542"/><stop offset="1" stop-color="#b8860b"/>
-      </linearGradient>
-    </defs>
-    <path fill="url(#ouro)" d="M8 78 L14 34 L36 56 L50 24 L64 56 L86 34 L92 78 Z"/>
-    <rect x="8" y="80" width="84" height="9" rx="4" fill="url(#ouro)"/>
-    <circle cx="14" cy="30" r="6" fill="url(#ouro)"/>
-    <circle cx="50" cy="19" r="7" fill="url(#ouro)"/>
-    <circle cx="86" cy="30" r="6" fill="url(#ouro)"/>
-    <circle cx="50" cy="66" r="6" fill="#4c1d95"/>
-    <circle cx="30" cy="69" r="4.5" fill="#4c1d95"/>
-    <circle cx="70" cy="69" r="4.5" fill="#4c1d95"/>
-  </svg>
+<div class="hero"><div class="wrap">
+<span class="selo">Compra confirmada</span>
+<h1>Seu império começa <span>aqui.</span></h1>
+<p>Baixe o guia completo e todos os bônus do pacote. Guarde este link: ele é a sua área privada de entrega para acessar os arquivos quando precisar.</p>
+<p class="aviso">Clique em qualquer card para baixar o PDF. Recomendamos salvar os arquivos no celular ou computador logo no primeiro acesso.</p>
+</div></div>
 
-  <span class="selo">Compra confirmada</span>
-  <h1>Obrigado! Seu <span class="ouro">império</span> começa agora.</h1>
-  <p class="sub">Pagamento aprovado e guia liberado. Baixe o PDF abaixo e guarde este link — ele é o seu acesso ao material.</p>
+<section><div class="wrap">
+<p class="rotulo">Entregável principal</p><h2>Guia completo</h2>
+<p class="intro">Comece por ele. Depois use os bônus como ferramentas de execução durante os 30 dias.</p>
+<a class="destaque" href="imperio-do-afiliado-guia.pdf" download>
+<div class="capa"><svg viewBox="0 0 64 64" width="66" height="66" aria-hidden="true"><path d="M6 46 L12 20 L24 34 L32 14 L40 34 L52 20 L58 46 Z" fill="#f5c542"/><rect x="6" y="48" width="52" height="6" rx="3" fill="#f5c542"/></svg><p class="mini">GUIA COMPLETO · MULTI-NICHO</p><h3>Império<br>do Afiliado</h3><p>Shopee · Mercado Livre · Amazon · ClickBank</p></div>
+<div class="conteudo"><span class="tag">Download principal</span><h3>Império do Afiliado — Guia Completo</h3>
+<p>O sistema inteiro do afiliado iniciante: cadastro passo a passo nas quatro plataformas, nicho, garimpo, conta da comissão, vitrine com SEO básico, canais, criativo, rotina, plano de 30 dias, erros que derrubam conta, recebimento e checklist.</p>
+<div class="meta"><span>PDF</span><span>30 páginas</span><span>12 capítulos + apêndice</span><span>2,4 MB</span></div>
+<span class="baixar">↓ Baixar o guia em PDF</span></div>
+</a>
+</div></section>
 
-  <section class="card">
-    <h2>Império do Afiliado — Guia Completo</h2>
-    <p>30 páginas · 12 capítulos · plano de 30 dias<br>Shopee, Mercado Livre, Amazon e ClickBank</p>
-    <a class="botao" href="imperio-do-afiliado-guia.pdf" download="Imperio-do-Afiliado-Guia-Completo.pdf">⬇ Baixar o guia em PDF</a>
-    <p class="nota">O arquivo abre no celular, tablet e computador. Se o download não começar, toque e segure no botão e escolha “baixar link”.</p>
-  </section>
+<section style="padding-top:0"><div class="wrap">
+<p class="rotulo">Bônus do pacote</p><h2>Suas 5 ferramentas de execução</h2>
+<p class="intro">Arquivos separados, prontos para baixar, imprimir e preencher durante a operação.</p>
+<div class="grid">
+<a class="card" href="bonus/01-scorecard-do-garimpo.pdf" download><span class="icone">★</span><h3>Scorecard do Garimpo</h3><p>Pontue produtos, calcule a comissão em reais e decida com critério antes de postar.</p><div class="meta"><span>PDF</span><span>6 páginas</span><span>Imprimível</span></div><span class="baixar">↓ Baixar bônus</span></a>
+<a class="card" href="bonus/02-pack-de-roteiros-e-legendas.pdf" download><span class="icone">▶</span><h3>Pack de Roteiros e Legendas</h3><p>Ganchos, roteiros UGC/POV, comparação, antes e depois honesto, legendas e chamadas prontas.</p><div class="meta"><span>PDF</span><span>6 páginas</span><span>Modelos prontos</span></div><span class="baixar">↓ Baixar bônus</span></a>
+<a class="card" href="bonus/03-calendario-de-postagem-30-dias.pdf" download><span class="icone">30</span><h3>Calendário de Postagem</h3><p>30 dias preenchíveis com tema, produto, formato, canal, cliques, pedidos e revisão semanal.</p><div class="meta"><span>PDF</span><span>8 páginas</span><span>Preenchível</span></div><span class="baixar">↓ Baixar bônus</span></a>
+<a class="card" href="bonus/04-checklist-de-lancamento.pdf" download><span class="icone">✓</span><h3>Checklist de Lançamento</h3><p>Da fundação ao recebimento: contas, garimpo, vitrine, conteúdo, publicação e métricas.</p><div class="meta"><span>PDF</span><span>6 páginas</span><span>Passo a passo</span></div><span class="baixar">↓ Baixar bônus</span></a>
+<a class="card" href="bonus/05-banco-de-produtos-modelo.pdf" download><span class="icone">♛</span><h3>Banco de Produtos Modelo</h3><p>Organize candidatos, links testados, nota, status, cliques, pedidos e próxima ação.</p><div class="meta"><span>PDF</span><span>6 páginas</span><span>Modelo em PDF</span></div><span class="baixar">↓ Baixar bônus</span></a>
+</div>
+</div></section>
 
-  <section class="passos">
-    <h2>Próximos passos</h2>
-    <ol>
-      <li><span><strong>Baixe e salve o PDF</strong> em um lugar fácil de achar — ele é seu, para sempre.</span></li>
-      <li><span><strong>Leia os capítulos 1 a 3 hoje</strong> e escolha seu nicho e a primeira plataforma.</span></li>
-      <li><span><strong>Garimpe os primeiros produtos</strong> com o scorecard do guia, priorizando comissão extra.</span></li>
-      <li><span><strong>Monte sua vitrine e poste todos os dias</strong> seguindo o plano de 30 dias, sem pular a cadência.</span></li>
-    </ol>
-  </section>
-
-  <footer>
-    <p class="marca">Império do Afiliado</p>
-    <p>Material educativo. Resultados dependem de execução e constância — sem promessa de renda.</p>
-  </footer>
+<section class="passos"><div class="wrap">
+<p class="rotulo">Próximos passos</p><h2>Como começar sem travar</h2>
+<div class="lista-passos">
+<article class="passo"><b>1</b><h3>Leia o mapa</h3><p>Leia o guia na ordem na primeira vez, sem tentar executar tudo no mesmo dia.</p></article>
+<article class="passo"><b>2</b><h3>Escolha o território</h3><p>Defina um nicho e uma plataforma inicial. Um começo focado vence quatro frentes abertas.</p></article>
+<article class="passo"><b>3</b><h3>Garimpe e registre</h3><p>Use o Scorecard e o Banco de Produtos antes de montar a vitrine ou postar.</p></article>
+<article class="passo"><b>4</b><h3>Execute 30 dias</h3><p>Preencha o calendário, poste com cadência segura e revise os números toda semana.</p></article>
+</div>
+<div class="garantia"><div class="selo7" aria-hidden="true"><strong>7</strong><span>dias</span></div><div>
+<h3>Garantia de 7 dias</h3>
+<p>Você tem 7 dias corridos a partir da compra para avaliar o material. Se entender que ele não faz sentido para você, solicite o reembolso dentro desse prazo pelo e-mail de suporte informado no checkout, usando o mesmo e-mail da compra.</p>
+</div></div>
+</div></section>
 </main>
+<footer><div class="wrap">
+<p><strong>Império do Afiliado — Área do Cliente</strong></p>
+<p>Este produto não garante resultados. Comissão de afiliado depende de vendas realizadas pelo seu link e das regras de cada plataforma.</p>
+<p>© 2027 Império do Afiliado. Todos os direitos reservados.</p>
+</div></footer>
 </body>
 </html>
